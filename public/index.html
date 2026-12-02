@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZöldVonal Kert – Fűvágás és sövénynyírás</title>
+  <meta name="description" content="Fűvágás és sövénynyírás gyorsan, precízen, korrekt áron. Kérj ingyenes árajánlatot online kalkulátorunkkal!">
+  <meta name="theme-color" content="#0f3d24">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90">
+
+  <!-- Felső sáv -->
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4">
+        <span><i class="bi bi-geo-alt-fill me-2"></i><span data-company="area">Budapest és környéke</span></span>
+        <span><i class="bi bi-clock-fill me-2"></i><span data-company="hours">H–Szo: 7:00–19:00</span></span>
+      </div>
+      <div class="d-flex gap-4">
+        <a href="tel:+36301234567" data-company-link="phone"><i class="bi bi-telephone-fill me-2"></i><span data-company="phone">+36 30 123 4567</span></a>
+        <a href="mailto:info@zoldvonalkert.hu" data-company-link="email"><i class="bi bi-envelope-fill me-2"></i><span data-company="email">info@zoldvonalkert.hu</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigáció -->
+  <nav id="mainNav" class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <span class="brand-icon"><i class="bi bi-tree-fill"></i></span>
+        <span>ZöldVonal<span class="text-accent"> Kert</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Menü">
+        <i class="bi bi-list fs-1"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Főoldal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#szolgaltatasok">Szolgáltatások</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rolunk">Rólunk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kalkulator">Árkalkulátor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gyik">GYIK</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-accent rounded-pill px-4 py-2" href="#kapcsolat">Ajánlatkérés</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="hero-leaves" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 text-white reveal">
+          <span class="hero-badge"><i class="bi bi-stars me-2"></i>Ingyenes felmérés és árajánlat</span>
+          <h1 class="display-3 fw-bold mt-3 mb-4">Rendezett kert, <span class="text-accent typed" data-words="gond nélkül.|precízen.|időben.">gond nélkül.</span></h1>
+          <p class="lead mb-4 opacity-75">Fűvágás és sövénynyírás magánkertekben, társasházaknál és cégeknek. Te élvezed a kertet, a munkát mi végezzük.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#kalkulator" class="btn btn-accent btn-lg rounded-pill px-4"><i class="bi bi-calculator me-2"></i>Árat számolok</a>
+            <a href="#szolgaltatasok" class="btn btn-outline-light btn-lg rounded-pill px-4">Szolgáltatások</a>
+          </div>
+          <div class="hero-points mt-5">
+            <span><i class="bi bi-check-circle-fill"></i>Saját profi gépek</span>
+            <span><i class="bi bi-check-circle-fill"></i>Elszállítjuk a zöldet</span>
+            <span><i class="bi bi-check-circle-fill"></i>Hétvégén is</span>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal delay-1">
+          <div class="hero-art">
+            <svg viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kert illusztráció">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#d9f7c4"/><stop offset="1" stop-color="#f4ffe9"/>
+                </linearGradient>
+                <linearGradient id="lawnA" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#5fae3a"/><stop offset="1" stop-color="#7cc84d"/>
+                </linearGradient>
+                <pattern id="stripes" width="60" height="200" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+                  <rect width="30" height="200" fill="#6dbb41"/><rect x="30" width="30" height="200" fill="#5aa833"/>
+                </pattern>
+                <clipPath id="frame"><rect x="10" y="10" width="500" height="420" rx="36"/></clipPath>
+              </defs>
+              <g clip-path="url(#frame)">
+                <rect x="10" y="10" width="500" height="420" fill="url(#sky)"/>
+                <circle class="sun" cx="420" cy="90" r="38" fill="#ffd24d"/>
+                <g class="cloud"><ellipse cx="120" cy="80" rx="46" ry="18" fill="#fff"/><ellipse cx="150" cy="70" rx="30" ry="18" fill="#fff"/></g>
+                <!-- Sövény -->
+                <rect x="10" y="170" width="500" height="90" rx="30" fill="#2f7a35"/>
+                <g fill="#3a8f40">
+                  <circle cx="60" cy="175" r="26"/><circle cx="120" cy="170" r="28"/><circle cx="185" cy="176" r="25"/>
+                  <circle cx="250" cy="170" r="28"/><circle cx="315" cy="175" r="26"/><circle cx="380" cy="171" r="27"/><circle cx="450" cy="175" r="28"/>
+                </g>
+                <!-- Gyep csíkokkal -->
+                <rect x="10" y="250" width="500" height="190" fill="url(#stripes)"/>
+                <!-- Fűnyíró -->
+                <g class="mower">
+                  <rect x="0" y="0" width="86" height="40" rx="12" fill="#ff7a1a"/>
+                  <rect x="10" y="-8" width="60" height="14" rx="7" fill="#e0620a"/>
+                  <circle cx="16" cy="44" r="12" fill="#1f2a1f"/><circle cx="16" cy="44" r="5" fill="#9aa59a"/>
+                  <circle cx="70" cy="44" r="12" fill="#1f2a1f"/><circle cx="70" cy="44" r="5" fill="#9aa59a"/>
+                  <path d="M80 4 L130 -60" stroke="#1f2a1f" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M118 -64 L142 -56" stroke="#1f2a1f" stroke-width="9" stroke-linecap="round"/>
+                </g>
+              </g>
+              <rect x="10" y="10" width="500" height="420" rx="36" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="4"/>
+            </svg>
+            <div class="floating-card card-1"><i class="bi bi-lightning-charge-fill"></i><div><strong>Gyors kiszállás</strong><small>akár 48 órán belül</small></div></div>
+            <div class="floating-card card-2"><i class="bi bi-shield-check"></i><div><strong>Fix ár</strong><small>nincs rejtett költség</small></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z" fill="#f7fbf3"/></svg>
+  </header>
+
+  <!-- Előnyök -->
+  <section class="facts py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3 reveal"><div class="fact"><i class="bi bi-reply-all-fill"></i><h3><span class="counter" data-target="24">0</span> óra</h3><p>alatt válaszolunk</p></div></div>
+        <div class="col-6 col-lg-3 reveal delay-1"><div class="fact"><i class="bi bi-cash-coin"></i><h3><span class="counter" data-target="0">0</span> Ft</h3><p>a felmérés díja</p></div></div>
+        <div class="col-6 col-lg-3 reveal delay-2"><div class="fact"><i class="bi bi-calendar2-week-fill"></i><h3><span class="counter" data-target="6">0</span> nap</h3><p>a héten dolgozunk</p></div></div>
+        <div class="col-6 col-lg-3 reveal delay-3"><div class="fact"><i class="bi bi-percent"></i><h3>-<span class="counter" data-target="15">0</span>%</h3><p>rendszeres kedvezmény</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Szolgáltatások -->
+  <section id="szolgaltatasok" class="section">
+    <div class="container">
+      <div class="section-title text-center reveal">
+        <span class="eyebrow">Szolgáltatásaink</span>
+        <h2>Amit a kertedért teszünk</h2>
+        <p>Két dologra szakosodtunk – és azt nagyon jól csináljuk.</p>
+      </div>
+      <div class="row g-4 justify-content-center" id="servicesGrid">
+        <!-- A kártyákat a JavaScript tölti be a /api/services végpontról -->
+        <div class="col-12 text-center text-muted py-5" id="servicesLoading">
+          <div class="spinner-border text-success" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rólunk + előtte/utána -->
+  <section id="rolunk" class="section bg-soft">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6 reveal">
+          <div class="compare" id="compare" aria-label="Előtte és utána összehasonlítás">
+            <div class="compare-after"><span class="compare-label right">Utána</span></div>
+            <div class="compare-before"><span class="compare-label left">Előtte</span></div>
+            <div class="compare-handle"><i class="bi bi-arrows-expand-vertical"></i></div>
+            <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Előtte/utána csúszka">
+          </div>
+          <p class="small text-muted text-center mt-2"><i class="bi bi-hand-index me-1"></i>Húzd a csúszkát!</p>
+        </div>
+        <div class="col-lg-6 reveal delay-1">
+          <span class="eyebrow">Rólunk</span>
+          <h2 class="mb-4">Kis csapat, nagy odafigyelés</h2>
+          <p>Fiatal, megbízható kertészeti vállalkozás vagyunk. Nem vállalunk mindent – csak fűvágást és sövénynyírást –, így minden munkánál ugyanazzal a precizitással dolgozunk.</p>
+          <ul class="check-list">
+            <li><i class="bi bi-check2-circle"></i>Pontos időpont, megbeszélt ár</li>
+            <li><i class="bi bi-check2-circle"></i>Szegélyvágás és takarítás minden munka után</li>
+            <li><i class="bi bi-check2-circle"></i>Rendszeres karbantartás egész szezonban</li>
+            <li><i class="bi bi-check2-circle"></i>Csendes, modern gépek</li>
+          </ul>
+          <a href="#kapcsolat" class="btn btn-primary-green rounded-pill px-4 mt-3">Kérek időpontot <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Folyamat -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title text-center reveal">
+        <span class="eyebrow">Hogyan működik?</span>
+        <h2>3 lépés a rendezett kertig</h2>
+      </div>
+      <div class="row g-4 steps">
+        <div class="col-md-4 reveal"><div class="step"><span class="step-num">1</span><i class="bi bi-chat-dots-fill"></i><h4>Ajánlatkérés</h4><p>Számold ki az árat a kalkulátorral, vagy írj nekünk pár fotóval.</p></div></div>
+        <div class="col-md-4 reveal delay-1"><div class="step"><span class="step-num">2</span><i class="bi bi-calendar-check-fill"></i><h4>Időpont</h4><p>Egyeztetünk egy neked megfelelő napot – akár hétvégén is.</p></div></div>
+        <div class="col-md-4 reveal delay-2"><div class="step"><span class="step-num">3</span><i class="bi bi-emoji-sunglasses-fill"></i><h4>Kész a kert</h4><p>Elvégezzük a munkát, összetakarítunk, te pedig pihensz.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Árkalkulátor -->
+  <section id="kalkulator" class="section calc-section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5 text-white reveal">
+          <span class="eyebrow light">Árkalkulátor</span>
+          <h2 class="text-white mb-4">Mennyibe kerül? Számold ki 10 másodperc alatt!</h2>
+          <p class="opacity-75">Add meg a fűfelület méretét és a sövény hosszát – a szerverünk azonnal kiszámolja a tájékoztató árat. Rendszeres megrendelésnél kedvezményt adunk.</p>
+          <div class="calc-tip"><i class="bi bi-lightbulb-fill"></i><span>Tipp: egy átlagos családi ház kertje 200–600 m².</span></div>
+        </div>
+        <div class="col-lg-7 reveal delay-1">
+          <form id="quoteForm" class="calc-card" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label" for="lawnArea">Fűfelület (m²)</label>
+                <input type="number" class="form-control" id="lawnArea" name="lawnArea" min="0" max="50000" placeholder="pl. 400">
+              </div>
+              <div class="col-sm-6 d-flex align-items-end">
+                <div class="form-check form-switch mb-2">
+                  <input class="form-check-input" type="checkbox" id="tallGrass" name="tallGrass">
+                  <label class="form-check-label" for="tallGrass">Magas, elhanyagolt fű</label>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label" for="hedgeLength">Sövény hossza (folyóméter)</label>
+                <input type="number" class="form-control" id="hedgeLength" name="hedgeLength" min="0" max="2000" placeholder="pl. 25">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label" for="hedgeHeight">Sövény magassága</label>
+                <select class="form-select" id="hedgeHeight" name="hedgeHeight">
+                  <option value="low">1,5 m alatt</option>
+                  <option value="mid">1,5 – 2,5 m</option>
+                  <option value="high">2,5 m felett</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label d-block">Gyakoriság</label>
+                <div class="freq-group" role="radiogroup">
+                  <input type="radio" class="btn-check" name="frequency" id="fOnce" value="once" checked>
+                  <label class="freq-btn" for="fOnce">Egyszeri</label>
+                  <input type="radio" class="btn-check" name="frequency" id="fBi" value="biweekly">
+                  <label class="freq-btn" for="fBi">Kéthetente <small>-10%</small></label>
+                  <input type="radio" class="btn-check" name="frequency" id="fWeek" value="weekly">
+                  <label class="freq-btn" for="fWeek">Hetente <small>-15%</small></label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="waste" name="waste" checked>
+                  <label class="form-check-label" for="waste">Zöldhulladék elszállítását is kérem</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="quote-result mt-4" id="quoteResult" aria-live="polite">
+              <div class="quote-empty"><i class="bi bi-calculator"></i> Add meg az adatokat az árhoz.</div>
+            </div>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <a href="#kapcsolat" class="btn btn-accent rounded-pill px-4 d-none" id="quoteToContact"><i class="bi bi-send me-2"></i>Ezt kérem – ajánlatkérés</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GYIK -->
+  <section id="gyik" class="section">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-title text-center reveal">
+        <span class="eyebrow">GYIK</span>
+        <h2>Gyakori kérdések</h2>
+      </div>
+      <div class="accordion reveal" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Milyen gyakran érdemes füvet nyírni?</button></h3>
+          <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Főszezonban (április–június) hetente, nyáron és ősszel általában kéthetente. Rendszeres megrendelésnél kedvezményt adunk.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Mikor lehet sövényt nyírni?</button></h3>
+          <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Évente általában 2–3 alkalommal: tavasz végén, nyár közepén és kora ősszel. A madarak fészkelési idejére figyelünk.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Ott kell lennem a munka alatt?</button></h3>
+          <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Nem szükséges. Ha a kert hozzáférhető, egyeztetés után a távollétedben is elvégezzük a munkát, és fotót küldünk az eredményről.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Mi a helyzet a levágott fűvel és ágakkal?</button></h3>
+          <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Kérésre összegyűjtjük és elszállítjuk, vagy a komposztálódhoz készítjük. A munka után mindig összetakarítunk.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kapcsolat -->
+  <section id="kapcsolat" class="section bg-soft">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5 reveal">
+          <span class="eyebrow">Kapcsolat</span>
+          <h2 class="mb-4">Kérj ingyenes árajánlatot</h2>
+          <p>Írj pár sort a kertedről – ha tudsz, küldj fotót is e-mailben. 24 órán belül válaszolunk.</p>
+          <div class="contact-item"><i class="bi bi-telephone-fill"></i><div><small>Telefon</small><a href="tel:+36301234567" data-company-link="phone"><span data-company="phone">+36 30 123 4567</span></a></div></div>
+          <div class="contact-item"><i class="bi bi-envelope-fill"></i><div><small>E-mail</small><a href="mailto:info@zoldvonalkert.hu" data-company-link="email"><span data-company="email">info@zoldvonalkert.hu</span></a></div></div>
+          <div class="contact-item"><i class="bi bi-geo-alt-fill"></i><div><small>Szolgáltatási terület</small><span data-company="area">Budapest és környéke</span></div></div>
+          <div class="contact-item"><i class="bi bi-clock-fill"></i><div><small>Nyitvatartás</small><span data-company="hours">H–Szo: 7:00–19:00</span></div></div>
+        </div>
+        <div class="col-lg-7 reveal delay-1">
+          <form id="contactForm" class="contact-card" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="cName">Név *</label>
+                <input type="text" class="form-control" id="cName" name="name" autocomplete="name" required>
+                <div class="invalid-feedback" data-error="name"></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="cEmail">E-mail *</label>
+                <input type="email" class="form-control" id="cEmail" name="email" autocomplete="email" required>
+                <div class="invalid-feedback" data-error="email"></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="cPhone">Telefon</label>
+                <input type="tel" class="form-control" id="cPhone" name="phone" autocomplete="tel" placeholder="+36 ...">
+                <div class="invalid-feedback" data-error="phone"></div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="cService">Szolgáltatás *</label>
+                <select class="form-select" id="cService" name="service" required>
+                  <option value="">Válassz…</option>
+                  <option value="funyiras">Fűnyírás</option>
+                  <option value="sovenynyiras">Sövénynyírás</option>
+                  <option value="mindketto">Mindkettő</option>
+                  <option value="egyeb">Egyéb kérdés</option>
+                </select>
+                <div class="invalid-feedback" data-error="service"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cAddress">Település / cím</label>
+                <input type="text" class="form-control" id="cAddress" name="address" autocomplete="street-address">
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="cMessage">Üzenet *</label>
+                <textarea class="form-control" id="cMessage" name="message" rows="4" required placeholder="Pl. kb. 400 m² fű, 20 m tuja sövény, kéthetente…"></textarea>
+                <div class="invalid-feedback" data-error="message"></div>
+              </div>
+              <!-- Spam csapda -->
+              <input type="text" name="website" class="d-none" tabindex="-1" autocomplete="off">
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-green btn-lg rounded-pill px-5 w-100 w-md-auto">
+                  <span class="btn-text"><i class="bi bi-send-fill me-2"></i>Üzenet küldése</span>
+                  <span class="spinner-border spinner-border-sm d-none" role="status"></span>
+                </button>
+              </div>
+              <div class="col-12"><div id="contactAlert" class="alert d-none mb-0" role="alert"></div></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lábléc -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand d-flex align-items-center mb-3" href="#home">
+            <span class="brand-icon"><i class="bi bi-tree-fill"></i></span>
+            <span class="text-white">ZöldVonal<span class="text-accent"> Kert</span></span>
+          </a>
+          <p class="opacity-75">Fűvágás és sövénynyírás – gyorsan, precízen, korrekt áron.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Szolgáltatások</h5>
+          <ul class="list-unstyled">
+            <li><a href="#szolgaltatasok">Fűnyírás</a></li>
+            <li><a href="#szolgaltatasok">Sövénynyírás</a></li>
+            <li><a href="#szolgaltatasok">Zöldhulladék elszállítás</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h5>Elérhetőség</h5>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-telephone me-2"></i><span data-company="phone">+36 30 123 4567</span></li>
+            <li><i class="bi bi-envelope me-2"></i><span data-company="email">info@zoldvonalkert.hu</span></li>
+            <li><i class="bi bi-geo-alt me-2"></i><span data-company="area">Budapest és környéke</span></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small opacity-50 mb-0">© <span id="year"></span> ZöldVonal Kert. Minden jog fenntartva.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" aria-label="Vissza a tetejére"><i class="bi bi-arrow-up"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
